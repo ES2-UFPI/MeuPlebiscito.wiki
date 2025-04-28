@@ -10,5 +10,4 @@ O Meu Plebiscito é uma plataforma web criada para facilitar o acesso da popula�
 
 - [Visão Geral](https://github.com/SEU-REPOSITORIO/wiki/Visão-Geral)
 - [Detalhamento dos Módulos](https://github.com/SEU-REPOSITORIO/wiki/Detalhamento-dos-Módulos)
-- [Diagrama de Implantação](https://github.com/SEU-REPOSITORIO/wiki/Diagrama-de-Implantação)
-- [Definição Tecnológica](https://github.com/SEU-REPOSITORIO/wiki/Definição-Tecnológica)
+- [Definição Tecnológica](https://github.com/gutoportelaa/MeuPlebiscito/wiki/Defini%C3%A7%C3%A3o-Tecnol%C3%B3gica)
