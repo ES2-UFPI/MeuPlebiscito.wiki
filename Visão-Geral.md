@@ -17,7 +17,7 @@ O sistema adota o padrão arquitetural **MVC (Model-View-Controller)**:
 
 ## Comunicação entre Módulos
 
-- Comunicação via **REST APIs** com autenticação JWT.
+- Comunicação via **REST APIs**.
 - Serviços externos integrados para atualização automática de dados políticos.
 
 ---
