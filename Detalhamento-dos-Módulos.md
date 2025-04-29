@@ -17,7 +17,7 @@
 
 ## Padrões de Projeto Utilizados
 
-- **aaa:** bbb
-- **aaa:** bbb
+- **Builder:** para construção de classes como político e notícia
+- **Adapter:** para conversão de diferentes modelos de dados
 
 ---
