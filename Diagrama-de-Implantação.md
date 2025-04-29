@@ -2,7 +2,7 @@
 ![Diagrama de Implementação](DiagraImplementacao.png)
 # Diagrama de Implementação - Explicação
 
-Este diagrama representa a arquitetura de um sistema completo com frontend, backend, banco de dados e integrações externas.
+Este diagrama representa a arquitetura de um sistema completo com frontend, backend, banco de dados e integrações externas.Integração
 
 ## Componentes Principais
 
@@ -31,8 +31,8 @@ Este diagrama representa a arquitetura de um sistema completo com frontend, back
 
 | Origem → Destino         | Protocolo/Formato       | Finalidade                          |
 |--------------------------|-------------------------|-------------------------------------|
-| Frontend → Backend       | HTTPS/REST/JSON         | TComunicação entre UI e lógica de negócios            |
+| Frontend → Backend       | HTTPS/REST/JSON         | Comunicação entre UI e lógica de negócios            |
 | Backend → Firebase Auth  |HTTPS / API Call                      | Autenticação de usuários            |
-| Backend → Firestore      | HTTPS / CRUD                   | PPersistência e recuperação de dados               |
+| Backend → Firestore      | HTTPS / CRUD                   | Persistência e recuperação de dados               |
 | Backend → APIs Externas  | HTTPS/API Calls         | Integração com serviços externos    |
   
