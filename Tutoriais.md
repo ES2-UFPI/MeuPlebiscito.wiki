@@ -9,7 +9,7 @@ Esta seção contém tutoriais elaborados pelos membros do grupo com o objetivo 
 * 🚪​ Vercel (Hospedagem da aplicação)
 ### 📹 Videoaulas
 * [Gutemberg: React e Node.js](https://drive.google.com/file/d/1uj_RSXwegqXRAOKkMzT7Yjj1ECY_Hi1M/view?usp=drive_link)
-* Kauã: FastAPI
+* [Kauã: FastAPI](https://drive.google.com/file/d/1fSS1WGyVpSAAH1ZuE7y0cITwtRTTcOMr/view?usp=drive_link)
 * [Heverton: Firebase](https://drive.google.com/file/d/1jjc0WpmE-gSdFe46oBrMehRbXsjnzChn/view?usp=drive_link)
 * [Marcos Victor: NLP](https://drive.google.com/file/d/188jbx9nT2Wj196Bgcw9VYp2KgVezgI2H/view?usp=drive_link)
 * Matheus: Vercel
