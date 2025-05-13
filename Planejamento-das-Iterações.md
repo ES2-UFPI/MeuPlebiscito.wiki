@@ -1,0 +1,59 @@
+## Atalhos
+* 1ª Iteração
+* 2ª Iteração
+* 3ª Iteração
+## Histórico de revisões deste documento<html><body>
+<!--StartFragment-->
+Data | Versão | Descrição | Ator
+-- | -- | -- | --
+10/05/2025 | 0.1 | Sprint 1: Planejamento | Heverton Macedo
+-- | -- | -- | --
+-- | -- | -- | --
+-- | -- | -- | --
+-- | ... |   |  
+<!--EndFragment-->
+# 1º Iteração
+## Informações do Sprint<html><body>
+<!--StartFragment-->
+Descrição | Valor
+-- | --
+Data de Início | DD/MM/2025
+Data de Término | 23/12/2025
+Total de Pontos | 24
+Duração | 14 dias
+Líder | Heverton Macedo
+
+<!--EndFragment-->
+## História Planejada do Sprint<html><body>
+<!--StartFragment-->
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+-- | -- | -- | -- | -- | --
+Definição das Fontes de Dados | Pesquisar e selecionar APIs oficiais para extrair dados| #1 | 2 | -- | --  
+Backend: Coleta e Armazenamento | Desenvolver scripts em Python para consumir APIs selecionadas | #10 | 5 | -- | --
+Frontend: Exibição Básica | Criar página React com tabela responsiva que lista parlamentares | #4 | 3 | -- | --
+Tratamento de Dados | Padronizar dados e criar filtros básicos | #5 | 3 | -- | --
+Autenticação e Conexão| Configurar autenticação nas APIs e implementar sistema de retentativas em caso de falha | ... | 5 | -- | --
+Criar sistema de autenticação | Usar para rodar scripts de coleta diariamente | ... | 6 | -- | --
+... | ... | ... | ... | ... |  
+
+<!--EndFragment-->
+
+## Avaliação do Desempenho<html><body>
+<!--StartFragment-->
+Membro | Desempenho | Avaliação
+-- | -- | --
+... | ... | ...
+... | ... | ...
+... | ... | ...
+
+<!--EndFragment-->
+## Sprint Review
+### Planejado
+* ...
+### Implementado
+* ...
+## Sprint Retrospective
+### Problemas
+* ...
+### Ações
+* ...
