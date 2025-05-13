@@ -29,8 +29,8 @@ Líder | Heverton Macedo
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
 Definição das Fontes de Dados | Pesquisar e selecionar APIs oficiais para extrair dados| #1 | 2 | -- | --  
-Backend: Coleta e Armazenamento | Desenvolver scripts em Python para consumir APIs selecionadas | #2 | 5 | -- | --
-Frontend: Exibição Básica | Criar página React com tabela responsiva que lista parlamentares | #3 | 3 | -- | --
+Pegar dados das API | Backend: Coleta e Armazenamento, Desenvolver scripts em Python para consumir APIs selecionadas | #2 | 5 | -- | --
+Tela para exibir dados| Frontend: Exibição Básica, Criar página React com tabela responsiva que lista parlamentares | #3 | 3 | -- | --
 Tratamento de Dados | Padronizar dados e criar filtros básicos | #4 | 3 | -- | --
 Autenticação e Conexão| Configurar autenticação nas APIs e implementar sistema de retentativas em caso de falha | #5 | 5 | -- | --
 Criar sistema de autenticação | Usar para rodar scripts de coleta diariamente | #6 | 6 | -- | --
