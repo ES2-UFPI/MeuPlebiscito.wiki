@@ -33,7 +33,7 @@ Pegar dados das API | Backend: Coleta e Armazenamento, Desenvolver scripts em Py
 Tela para exibir dados| Frontend: Exibição Básica, Criar página React com tabela responsiva que lista parlamentares | [#3](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=110355876&issue=ES2-UFPI%7CMeuPlebiscito%7C3) | 3 | -- | --
 Tratamento de Dados | Padronizar dados e criar filtros básicos | [#4](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=110355914&issue=ES2-UFPI%7CMeuPlebiscito%7C4) | 3 | -- | --
 Autenticação e Conexão| Configurar autenticação nas APIs e implementar sistema de retentativas em caso de falha | [#5](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=110355944&issue=ES2-UFPI%7CMeuPlebiscito%7C5) | 5 | -- | --
-Criar sistema de autenticação | Usar para rodar scripts de coleta diariamente | [#6](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=110355973&issue=ES2-UFPI%7CMeuPlebiscito%7C6) | 6 | -- | --
+Criar sistema de automação | Usar para rodar scripts de coleta diariamente | [#6](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=110355973&issue=ES2-UFPI%7CMeuPlebiscito%7C6) | 6 | -- | --
 ... | ... | ... | ... | ... |  
 
 <!--EndFragment-->
