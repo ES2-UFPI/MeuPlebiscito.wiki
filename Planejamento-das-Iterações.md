@@ -45,7 +45,7 @@ Membro | Desempenho | Avaliação
 Kauã Machado | Trabalhou ativamente no back-end, conforme a Issue #2 entregando os pontos de coleta e armazenamento da API| 1.15
 Gutemberg Portea | Responsável pelo front-end da aplicação, conforme a Issue #3, desenvolvendo a exibição de telas| 1.15
 Marcos Vitor| Responsável pelo tratamento de dados da API, Issue #4| 0.9
-Heverton Macedo| Responsável por scripts de automação, Issue #6, a atividade foi discutida e cancelada por meio de uma reunião | 0.9
+Heverton Macedo| Responsável por scripts de automação, Issue #6, a atividade foi discutida e cancelada por meio de uma reunião, atuou também como na gestão da equipe como lider da sprint | 0.9
 Matheus Kaiky| Responsável pela autenticação e conexão da API, Issue #5, a atividade foi discutida e cancelada por meio de uma reunião| 0.9
 ... | ... | ...
 
