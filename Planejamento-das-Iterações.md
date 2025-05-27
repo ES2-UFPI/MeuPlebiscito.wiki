@@ -52,11 +52,21 @@ Matheus Kaiky| Responsável pela autenticação e conexão da API, Issue #5, a a
 <!--EndFragment-->
 ## Sprint Review
 ### Planejado
-* ...
+* Definição de fontes de dados 
+* Coleta e armazenamento de dados 
+* Tratamento de dados
+* Autentificação e conexão (cancelada)
+* Automação (ancelada)
 ### Implementado
-* ...
+* Definição das fontes de dados
+* Coleta e armazenamento de dados
+* Tratamento de dados
 ## Sprint Retrospective
+A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as principais atividades previstas para a sprint, atividades tiveram de ser replanejadas para garantir a entrega do protótipo no tempo estimando e a equipe se mostrou comprometida com o projeto.
 ### Problemas
+* Falta de conhecimento profundo das ferramentas
+* Dificuldade na integração do Frontend com Backend
+* Problemas com o git; permissões e configuração do projeto
 * ...
 ### Ações
 * ...
