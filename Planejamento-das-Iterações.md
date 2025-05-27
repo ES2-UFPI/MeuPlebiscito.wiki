@@ -69,4 +69,5 @@ A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as pri
 * Problemas com o git; permissões e configuração do projeto
 * ...
 ### Ações
-* ...
+* Capacitação dos membros por estudos e prática no projeto
+* Resolução do problema do git por meio de conversa em aula com o professor
