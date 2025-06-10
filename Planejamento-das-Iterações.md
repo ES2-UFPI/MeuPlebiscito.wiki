@@ -17,8 +17,8 @@ Data | Versão | Descrição | Ator
 <!--StartFragment-->
 Descrição | Valor
 -- | --
-Data de Início | DD/MM/2025
-Data de Término | 23/12/2025
+Data de Início | 13/05/2025
+Data de Término | 27/05/2025
 Total de Pontos | 24
 Duração | 14 dias
 Líder | Heverton Macedo
@@ -56,7 +56,7 @@ Matheus Kaiky| Responsável pela autenticação e conexão da API, Issue #5, a a
 * Coleta e armazenamento de dados 
 * Tratamento de dados
 * Autentificação e conexão (cancelada)
-* Automação (ancelada)
+* Automação (cancelada)
 ### Implementado
 * Definição das fontes de dados
 * Coleta e armazenamento de dados
@@ -71,3 +71,53 @@ A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as pri
 ### Ações
 * Capacitação dos membros por estudos e prática no projeto
 * Resolução do problema do git por meio de conversa em aula com o professor
+
+# 2º Iteração
+## Informações do Sprint<html><body>
+<!--StartFragment-->
+Descrição | Valor
+-- | --
+Data de Início | DD/MM/2025
+Data de Término | 23/12/2025
+Total de Pontos | 24
+Duração | 14 dias
+Líder | XXXXX
+
+<!--EndFragment-->
+## História Planejada do Sprint<html><body>
+<!--StartFragment-->
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+-- | -- | -- | -- | -- | --
+Pesquisar tecnologia e projetar a interface do usuário (UI) | Definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| #X | 3 | -- | Não
+Desenvolver o backend de simplificação de texto | Desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | #X | 6 | -- | Não
+Desenvolver o frontend e integrar com o backend| Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | #X | 6 | -- | Não
+Definir dados e prototipar a visualização| Escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | #X | 3 | -- | Não
+Desenvolver componentes de gráficos estáticos| Criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | #X | 5 | -- | Não
+Adicionar interatividade e integrar com dados dinâmicos |  Implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
+... | ... | ... | ... | ... |  
+
+<!--EndFragment-->
+
+## Avaliação do Desempenho<html><body>
+<!--StartFragment-->
+Membro | Desempenho | Avaliação
+-- | -- | --
+Kauã Machado | -- | --
+Gutemberg Portea | -- | --
+Marcos Vitor| -- | --
+Heverton Macedo| -- | --
+Matheus Kaiky| -- | --
+... | ... | ...
+
+<!--EndFragment-->
+## Sprint Review
+### Planejado
+* ...
+### Implementado
+* ...
+## Sprint Retrospective
+*...
+### Problemas
+* ...
+### Ações
+* ...
