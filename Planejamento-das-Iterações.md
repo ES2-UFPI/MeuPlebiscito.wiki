@@ -1,5 +1,5 @@
 ## Atalhos
-* 1ª Iteração
+* [1ª Iteração](https://github.com/ES2-UFPI/MeuPlebiscito/wiki/Planejamento-das-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
 * 2ª Iteração
 * 3ª Iteração
 ## Histórico de revisões deste documento<html><body>
