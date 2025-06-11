@@ -79,21 +79,21 @@ Descrição | Valor
 -- | --
 Data de Início | DD/MM/2025
 Data de Término | 23/12/2025
-Total de Pontos | 24
+Total de Pontos | 28
 Duração | 14 dias
-Líder | XXXXX
+Líder | Heverton Macedo
 
 <!--EndFragment-->
 ## História Planejada do Sprint<html><body>
 <!--StartFragment-->
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-Pesquisar tecnologia e projetar a interface do usuário (UI) | Definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| #X | 3 | -- | Não
-Desenvolver o backend de simplificação de texto | Desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | #X | 6 | -- | Não
-Desenvolver o frontend e integrar com o backend| Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | #X | 6 | -- | Não
-Definir dados e prototipar a visualização| Escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | #X | 3 | -- | Não
-Desenvolver componentes de gráficos estáticos| Criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | #X | 5 | -- | Não
-Adicionar interatividade e integrar com dados dinâmicos |  Implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
+Definir interação com o usuário | Pesquisar tecnologia e projetar a interface do usuário (UI): definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| #X | 3 | -- | Não
+Desenvolver simplificação de texto| Desenvolver o backend de simplificação de texto: desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | #X | 6 | -- | Não
+Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | #X | 6 | -- | Não
+Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | #X | 3 | -- | Não
+Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | #X | 5 | -- | Não
+Exibição de dados interativa|  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
 ... | ... | ... | ... | ... |  
 
 <!--EndFragment-->
