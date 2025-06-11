@@ -88,12 +88,12 @@ Líder | Heverton Macedo
 <!--StartFragment-->
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
-Definir interação com o usuário | Pesquisar tecnologia e projetar a interface do usuário (UI): definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| #X | 3 | -- | Não
-Desenvolver simplificação de texto| Desenvolver o backend de simplificação de texto: desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | #X | 6 | -- | Não
-Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | #X | 6 | -- | Não
-Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | #X | 3 | -- | Não
-Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | #X | 5 | -- | Não
-Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
+Definir interação com o usuário | Pesquisar tecnologia e projetar a interface do usuário (UI): definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| [#42](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838271&issue=ES2-UFPI%7CMeuPlebiscito%7C42) | 3 | -- | Não
+Desenvolver simplificação de texto| Desenvolver o backend de simplificação de texto: desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | 6 | -- | Não
+Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | [#44](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838433&issue=ES2-UFPI%7CMeuPlebiscito%7C44) | 6 | -- | Não
+Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | [#45](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838471&issue=ES2-UFPI%7CMeuPlebiscito%7C45) | 3 | -- | Não
+Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | [#46](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838511&issue=ES2-UFPI%7CMeuPlebiscito%7C46) | 5 | -- | Não
+Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | [#47](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838558&issue=ES2-UFPI%7CMeuPlebiscito%7C47) | 5 | -- | Não
 ... | ... | ... | ... | ... |  
 
 <!--EndFragment-->
