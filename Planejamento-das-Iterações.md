@@ -7,9 +7,9 @@
 Data | Versão | Descrição | Ator
 -- | -- | -- | --
 10/05/2025 | 0.1 | Sprint 1: Planejamento | Heverton Macedo
-27/05/2025| 0.2| Srpint 1: Review| Heverton Macedo
--- | -- | -- | --
--- | -- | -- | --
+27/05/2025| 0.2 | Sprint 1: Review| Heverton Macedo
+09/05/2025| 0.3 | Sprint 2: Planejamento | Heverton Macedo
+11/05/2025| 0.4 | Sprint 2: Planejamento(Ajustes) | Heverton Macedo
 -- | ... |   |  
 <!--EndFragment-->
 # 1º Iteração
@@ -93,7 +93,7 @@ Desenvolver simplificação de texto| Desenvolver o backend de simplificação d
 Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | #X | 6 | -- | Não
 Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | #X | 3 | -- | Não
 Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | #X | 5 | -- | Não
-Exibição de dados interativa|  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
+Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | #X | 5 | -- | Não
 ... | ... | ... | ... | ... |  
 
 <!--EndFragment-->
