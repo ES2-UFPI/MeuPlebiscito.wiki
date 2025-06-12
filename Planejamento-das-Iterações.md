@@ -77,8 +77,8 @@ A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as pri
 <!--StartFragment-->
 Descrição | Valor
 -- | --
-Data de Início | DD/06/2025
-Data de Término | DD/06/2025
+Data de Início | 12/06/2025
+Data de Término | 26/06/2025
 Total de Pontos | 28
 Duração | 14 dias
 Líder | Heverton Macedo
