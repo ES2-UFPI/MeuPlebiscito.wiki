@@ -134,20 +134,25 @@ Exibição de dados interativa |  Adicionar interatividade e integrar com dados 
 
 ## Sprint Review
 ### Planejado
-* Definir interação com o usuário
-* Desenvolver simplificação de texto
-* Desenvolver telas de simplificação de texto
-* Definir quais e como os dados serão exibidos
-* Montar modelo de dashboard
-* Exibição de dados interativa
+- Reorganizar dados e funcionalidades do backend e frontend  
+- Atualizar e integrar rotas de Deputados (backend e frontend)
+- Desenvolver bachend de consulta a proposições legislativa
+- Desenvolver backend para simplificação de texto com IA
+- Desenvolver bachend de dashboard
+- Definir interação com o usuário
+- Pesquisar tecnologia e criar UI para simplificação de linguagem
+- Definir os dados e prototipar a visualização interativa e  de dashboard 
 
 ### Implementado
-* Definir interação com o usuário
-* Desenvolver simplificação de texto(rota/ia)
-* Desenvolver telas de simplificação de texto(Em progresso)
-* Definir quais e como os dados serão exibidos
-* Montar modelo de dashboard
-* Exibição de dados interativa
+
+- Backend e frontend foram reorganizados, com simplificação de funcionalidades e rotas
+- Rotas de consulta a proposições legislativas implementadas no backend
+- Integração completa das rotas de Deputados entre backend e frontend
+- Backend para simplificação de texto com IA desenvolvido
+- Layout, funcionalidades e interação da interface web definidos
+- Exibição de dados interativa
+- Testes unitários desenvolvidos para rotas de Deputados, Proposições e IA
+- Workflow de CI/CD configurado com sucesso
 
 ## Sprint Retrospective
 A sprint 2 mostra que o grupo cresceu e conseguiu desenvolver de maneira melhor o projeto a ideia está maturada e ja consegue tomar face através da entrega da da sprint, onde já se é possível perceber o proposito e funcionamento do software desenvolido.
