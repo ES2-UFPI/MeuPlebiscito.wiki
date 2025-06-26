@@ -127,9 +127,9 @@ Exibição de dados interativa |  Adicionar interatividade e integrar com dados 
 | Membro | Issue | Descrição do Teste |
 |:---|:---|:---|
 | [Kauã Machado](https://github.com/KauaMach) | [#64](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=117133362&issue=ES2-UFPI%7CMeuPlebiscito%7C64) | Teste módulo Proposições |
-| [Gutemberg Portela](https://github.com/gutoportelaa) | [#41]() |  |
+| [Gutemberg Portela](https://github.com/gutoportelaa) | [#41]() | [Testes para api](https://github.com/ES2-UFPI/MeuPlebiscito/blob/dev/backend/tests/test_api.py) |
 | [Marcos Victor](https://github.com/marcqavm) | [#58](https://github.com/seu-repo/issues/58) | Teste de renderização do componente DeputadoCard com dados mockados usando React Testing Library |
-| [Heverton Macedo](https://github.com/HevertonMac) | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | Testes udando biblioteca pytest para o modulo de IA rodando de modo local  |
+| [Heverton Macedo](https://github.com/HevertonMac) | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | [Testes udando biblioteca pytest para o modulo de IA rodando de modo local](https://github.com/ES2-UFPI/MeuPlebiscito/blob/dev/backend/tests/test_ia.py)  |
 | [Matheus Kaiky](https://github.com/matheuskaiky) | [#41]() |  |
 
 ## Sprint Review
