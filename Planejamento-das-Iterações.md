@@ -103,7 +103,7 @@ Desenvolver simplificação de texto| Desenvolver o backend de simplificação d
 Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | [#44](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838433&issue=ES2-UFPI%7CMeuPlebiscito%7C44) | 6 | Gutemberg e Matheus | Não
 Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | [#45](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838471&issue=ES2-UFPI%7CMeuPlebiscito%7C45) | 3 | Gutemberg e Kaua | Sim
 Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | [#46](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838511&issue=ES2-UFPI%7CMeuPlebiscito%7C46) | 5 | Marcos | Sim
-Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | [#47](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838558&issue=ES2-UFPI%7CMeuPlebiscito%7C47) | 5 | -- | Não
+Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | [#47](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838558&issue=ES2-UFPI%7CMeuPlebiscito%7C47) | 5 | Gutemberg e Kaua| Sim
 ... | ... | ... | ... | ... |  
 
 
@@ -131,71 +131,32 @@ Exibição de dados interativa |  Adicionar interatividade e integrar com dados 
 | [Heverton Macedo](https://github.com/HevertonMac) | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | Testes udando biblioteca pytest para o modulo de IA rodando de modo local  |
 | [Matheus Kaiky](https://github.com/matheuskaiky) | [#41]() |  |
 
-
-
-
-## Sprint Review
-
-### Planejado
-- Modelar e implementar o domínio de projetos, tipos de projetos e documentos no backend
-- Criar e listar tipos de projeto - backend e frontend
-- Atualizar e integrar rotas de oportunidades - backend e frontend
-- Implementar listagem e criação parcial de projetos no backend
-- Atualizar informações gerais de projetos - backend e frontend
-- Adicionar produtos base aos projetos - backend e frontend
-- Atualizar campos de documentos dos projetos - backend e frontend
-- Implementar funcionalidades com IA para preenchimento de campos de projetos
-- Iniciar desenvolvimento da funcionalidade de exportação de projetos em PDF pelo backend
-
-### Implementado
-- Modelagem completa de documentos, tipos de projeto e projeto no backend
-- Rotas de criação e listagem de tipos de projeto implementadas e integradas ao frontend
-- Atualizações completas nas rotas de criação e listagem de oportunidades - backend e frontend
-- Criação parcial de projetos com salvamento progressivo
-- Listagem de projetos e atualização de informações gerais implementadas com sucesso
-- Funcionalidade de adicionar produtos base a projetos finalizada - backend e frontend
-- Atualização de campos de documentos integrada entre backend e frontend
-- Funcionalidade com IA para preenchimento de campos de documentos implementada no frontend
-- Exportação de projetos em PDF implementada diretamente no frontend
-- **Testes unitários desenvolvidos para todos os casos de uso da aplicação**
-- **Testes end-to-end criados para cada controller exposto no backend**
-- **Workflow de CI/CD configurado no GitHub Actions para execução automatizada dos testes**
-
-> ❗ A exportação de projetos em PDF estava planejada para ser iniciada no backend como preparação para a Sprint 3. No entanto, com o encerramento antecipado das sprints, a equipe precisou adaptar a entrega e desenvolveu a funcionalidade diretamente no frontend para garantir a entrega do recurso.
-
----
-
-## Sprint Retrospective
-
-### Problemas
-- A exportação de PDF, inicialmente planejada como tarefa backend, teve de ser feita no frontend devido ao encerramento do ciclo de sprints
-- Integrações entre backend e frontend exigiram retrabalho por conta de mudanças simultâneas de contrato e estrutura
-
-### Ações
-- Ajustar o escopo das tarefas em futuras sprints (caso ocorram) para melhor alinhamento com o tempo disponível
-- Manter comunicação assíncrona eficaz entre backend e frontend para minimizar desalinhamentos
-- Documentar endpoints e contratos de API com antecedência
-- Garantir entregas incrementais, mesmo com mudanças de planejamento
-- Registrar decisões técnicas para facilitar o entendimento de trade-offs feitos ao longo do projeto
-
-
-
-
-
-
-
-
 ## Sprint Review
 ### Planejado
-* ...
+* Definir interação com o usuário
+* Desenvolver simplificação de texto
+* Desenvolver telas de simplificação de texto
+* Definir quais e como os dados serão exibidos
+* Montar modelo de dashboard
+* Exibição de dados interativa
+
 ### Implementado
-* ...
+* Definir interação com o usuário
+* Desenvolver simplificação de texto(rota/ia)
+* Desenvolver telas de simplificação de texto(Em progresso)
+* Definir quais e como os dados serão exibidos
+* Montar modelo de dashboard
+* Exibição de dados interativa
 
 ## Sprint Retrospective
-* ...
+A sprint 2 mostra que o grupo cresceu e conseguiu desenvolver de maneira melhor o projeto a ideia está maturada e ja consegue tomar face através da entrega da da sprint, onde já se é possível perceber o proposito e funcionamento do software desenvolido.
 ### Problemas
-* ...
+* Falta de tempo: o período apertou e a disciplina exige um nível de atenção que não foi possível de ser alcançada por todos os membros da equipe
+* Falta de Experiência: os membros do grupo sofrefram com a falta de experiência no desenvolvimento de software, não havia ninguém no grupo com experência previa, então tudo que foi feito, ainda que seguindo as indicações do professor, ocorreu de uma maneira complicada, com o grupo aprendendo na base da tentativa e erro
+* Dificuldades técnicas: a falta de conhecimento acerca de ferramentas, como no modulo de IA, dificultou a tomada de decisões acerca do projeto, resultando em atrasos e perdas de tempo
+
 ### Ações
-* ...
+* Seguir desenvolvendo para adquirir mais experência
+* Estudar mais ferramentas e sobre Front e Back
 
 
