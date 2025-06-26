@@ -99,7 +99,7 @@ A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as pri
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
 Definir interação com o usuário | Pesquisar tecnologia e projetar a interface do usuário (UI): definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| [#42](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838271&issue=ES2-UFPI%7CMeuPlebiscito%7C42) | 3 | Gutemberg, Heverton, Kaua, Matheus | Sim
-Desenvolver simplificação de texto| Desenvolver o backend de simplificação de texto: desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | 6 | Heverton | Não
+Desenvolver simplificação de texto| Desenvolver o backend de simplificação de texto: desenvolver o módulo de comunicação com a API de IA, criar o endpoint POST /api/simplify-text., testar o endpoint isoladamente | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | 6 | Heverton | Sim
 Desenvolver telas de simplificação de texto| Desenvolver o frontend e integrar com o backend: Implementar o componente de UI, conectar o frontend ao endpoint da API, adicionar tratamento de loading e erros | [#44](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838433&issue=ES2-UFPI%7CMeuPlebiscito%7C44) | 6 | Gutemberg e Matheus | Não
 Definir quais e como os dados serão exibidos| Definir dados e prototipar a visualização: escolher os tipos de gráficos, escolher a biblioteca de visualização (ex: Chart.js), criar um arquivo de dados de exemplo (mock-data.json) | [#45](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838471&issue=ES2-UFPI%7CMeuPlebiscito%7C45) | 3 | Gutemberg e Kaua | Sim
 Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: criar componentes reutilizáveis, renderizar os gráficos com os dados mockados, montar a página do dashboard | [#46](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838511&issue=ES2-UFPI%7CMeuPlebiscito%7C46) | 5 | Marcos | Sim
@@ -128,7 +128,7 @@ Exibição de dados interativa |  Adicionar interatividade e integrar com dados 
 | [Kauã Machado](https://github.com/KauaMach) | [#64](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=117133362&issue=ES2-UFPI%7CMeuPlebiscito%7C64) | Teste módulo Proposições |
 | [Gutemberg Portela](https://github.com/gutoportelaa) | [#41]() |  |
 | [Marcos Victor](https://github.com/marcqavm) | [#58](https://github.com/seu-repo/issues/58) | Teste de renderização do componente DeputadoCard com dados mockados usando React Testing Library |
-| [Heverton Macedo](https://github.com/HevertonMac) | [#41]() |  |
+| [Heverton Macedo](https://github.com/HevertonMac) | [#43](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838386&issue=ES2-UFPI%7CMeuPlebiscito%7C43) | Testes udando biblioteca pytest para o modulo de IA rodando de modo local  |
 | [Matheus Kaiky](https://github.com/matheuskaiky) | [#41]() |  |
 
 
