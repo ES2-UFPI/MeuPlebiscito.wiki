@@ -8,8 +8,9 @@ Data | Versão | Descrição | Ator
 -- | -- | -- | --
 10/05/2025 | 0.1 | Sprint 1: Planejamento | Heverton Macedo
 27/05/2025| 0.2 | Sprint 1: Review| Heverton Macedo
-09/05/2025| 0.3 | Sprint 2: Planejamento | Heverton Macedo
-11/05/2025| 0.4 | Sprint 2: Planejamento(Ajustes) | Heverton Macedo
+09/06/2025| 0.3 | Sprint 2: Planejamento | Heverton Macedo
+11/06/2025| 0.4 | Sprint 2: Planejamento(Ajustes) | Heverton Macedo
+26/06/2025| 0.5 | Sprint 2: Review | Heverton Macedo
 -- | ... |   |  
 <!--EndFragment-->
 # 1º Iteração
