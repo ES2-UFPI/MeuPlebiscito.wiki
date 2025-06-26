@@ -72,20 +72,30 @@ A primeira sprint de desenvolvimento do Meu Plebiscito conseguiu entregar as pri
 * Capacitação dos membros por estudos e prática no projeto
 * Resolução do problema do git por meio de conversa em aula com o professor
 
-# 2º Iteração
-## Informações do Sprint<html><body>
-<!--StartFragment-->
-Descrição | Valor
--- | --
-Data de Início | 12/06/2025
-Data de Término | 26/06/2025
-Total de Pontos | 28
-Duração | 14 dias
-Líder | Heverton Macedo
+***
 
-<!--EndFragment-->
-## História Planejada do Sprint<html><body>
-<!--StartFragment-->
+# 2º Iteração
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| **Data de Início** | 12/06/2025 |
+| **Data de Término** | 26/06/2025 |
+| **Total de Pontos** | 58 |
+| **Duração** | 14 dias |
+| **Líder** | [Heverton Macedo](https://github.com/HevertonMac) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| **Dono do Produto, Desenvolvedor e Avaliador** |[ Gutemberg Portela](https://github.com/gutoportelaa) |
+| **Desenvolvedor e Avaliador** | [Kauã Machado ](https://github.com/KauaMach) |
+| **Desenvolvedora e Avaliadora** | [Heverton Macedo](https://github.com/HevertonMac) |
+| **Desenvolvedor e Avaliador** | [ Matheus Kaiky](https://github.com/matheuskaiky) |
+| **Desenvolvedor e Avaliador** | [ Marcos Victor](https://github.com/marcqavm) |
+
+
+
+## História Planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | --
 Definir interação com o usuário | Pesquisar tecnologia e projetar a interface do usuário (UI): definir abordagem (API ou modelo próprio), mapear dicionário inicial de "juridiquês", desenhar mockups da tela| [#42](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838271&issue=ES2-UFPI%7CMeuPlebiscito%7C42) | 3 | Gutemberg, Heverton, Kaua, Matheus | Sim
@@ -96,35 +106,90 @@ Montar modelo de dashboard| Desenvolver componentes de gráficos estáticos: cri
 Exibição de dados interativa |  Adicionar interatividade e integrar com dados dinâmicos: implementar tooltips, filtros e cliques, substituir dados mock por chamada à API real | [#47](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=114838558&issue=ES2-UFPI%7CMeuPlebiscito%7C47) | 5 | -- | Não
 ... | ... | ... | ... | ... |  
 
-<!--EndFragment-->
+
 
 ## Avaliação do Desempenho<html><body>
-<!--StartFragment-->
-Membro | Desempenho | Avaliação
--- | -- | --
-Kauã Machado | Backend fazendo tudo que pode | 1.2
-Gutemberg Portea | Front detalhista e PO da ideia levando a serio o projeto | 1.2
-Marcos Vitor| Tenta colaborar com o que pode | 0.9
-Heverton Macedo| Lider, mas não sabe muito sobre front, back, faz o que pode | 0.8
-Matheus Kaiky| Tentando aprender, mas tb não sabe muito, aprendiz do front e integração | 0.9
-... | ... | ...
+
+| Membro | Desempenho | Avaliação |
+|:---|:---|:---|
+| [Kauã Machado ](https://github.com/KauaMach) |  Backend fazendo tudo que pode  | 1.2 |
+| [ Gutemberg Portela](https://github.com/gutoportelaa)  |  Front detalhista e PO da ideia levando a serio o projeto | 1.2 |
+|  [Heverton Macedo](https://github.com/HevertonMac)  |  Lider, mas não sabe muito sobre front, back, faz o que pode | 0.9 |
+|[ Matheus Kaiky](https://github.com/matheuskaiky) |  Tentando aprender, mas tb não sabe muito, aprendiz do front e integração | 0.9 |
+| [ Marcos Victor](https://github.com/marcqavm)|  Tenta colaborar com o que pode | 0.9 |
 
 <!--EndFragment-->
+
+
+## Testes
+
+| Membro | Issue | Descrição do Teste |
+|:---|:---|:---|
+| [Kauã Machado](https://github.com/KauaMach) | [#64](https://github.com/orgs/ES2-UFPI/projects/63/views/1?pane=issue&itemId=117133362&issue=ES2-UFPI%7CMeuPlebiscito%7C64) | Teste módulo Proposições |
+| [Gutemberg Portela](https://github.com/gutoportelaa) | [#41]() |  |
+| [Marcos Victor](https://github.com/marcqavm) | [#58](https://github.com/seu-repo/issues/58) | Teste de renderização do componente DeputadoCard com dados mockados usando React Testing Library |
+| [Heverton Macedo](https://github.com/HevertonMac) | [#41]() |  |
+| [Matheus Kaiky](https://github.com/matheuskaiky) | [#41]() |  |
+
+
+
+
+## Sprint Review
+
+### Planejado
+- Modelar e implementar o domínio de projetos, tipos de projetos e documentos no backend
+- Criar e listar tipos de projeto - backend e frontend
+- Atualizar e integrar rotas de oportunidades - backend e frontend
+- Implementar listagem e criação parcial de projetos no backend
+- Atualizar informações gerais de projetos - backend e frontend
+- Adicionar produtos base aos projetos - backend e frontend
+- Atualizar campos de documentos dos projetos - backend e frontend
+- Implementar funcionalidades com IA para preenchimento de campos de projetos
+- Iniciar desenvolvimento da funcionalidade de exportação de projetos em PDF pelo backend
+
+### Implementado
+- Modelagem completa de documentos, tipos de projeto e projeto no backend
+- Rotas de criação e listagem de tipos de projeto implementadas e integradas ao frontend
+- Atualizações completas nas rotas de criação e listagem de oportunidades - backend e frontend
+- Criação parcial de projetos com salvamento progressivo
+- Listagem de projetos e atualização de informações gerais implementadas com sucesso
+- Funcionalidade de adicionar produtos base a projetos finalizada - backend e frontend
+- Atualização de campos de documentos integrada entre backend e frontend
+- Funcionalidade com IA para preenchimento de campos de documentos implementada no frontend
+- Exportação de projetos em PDF implementada diretamente no frontend
+- **Testes unitários desenvolvidos para todos os casos de uso da aplicação**
+- **Testes end-to-end criados para cada controller exposto no backend**
+- **Workflow de CI/CD configurado no GitHub Actions para execução automatizada dos testes**
+
+> ❗ A exportação de projetos em PDF estava planejada para ser iniciada no backend como preparação para a Sprint 3. No entanto, com o encerramento antecipado das sprints, a equipe precisou adaptar a entrega e desenvolveu a funcionalidade diretamente no frontend para garantir a entrega do recurso.
+
+---
+
+## Sprint Retrospective
+
+### Problemas
+- A exportação de PDF, inicialmente planejada como tarefa backend, teve de ser feita no frontend devido ao encerramento do ciclo de sprints
+- Integrações entre backend e frontend exigiram retrabalho por conta de mudanças simultâneas de contrato e estrutura
+
+### Ações
+- Ajustar o escopo das tarefas em futuras sprints (caso ocorram) para melhor alinhamento com o tempo disponível
+- Manter comunicação assíncrona eficaz entre backend e frontend para minimizar desalinhamentos
+- Documentar endpoints e contratos de API com antecedência
+- Garantir entregas incrementais, mesmo com mudanças de planejamento
+- Registrar decisões técnicas para facilitar o entendimento de trade-offs feitos ao longo do projeto
+
+
+
+
+
+
+
+
 ## Sprint Review
 ### Planejado
 * ...
 ### Implementado
 * ...
-## Testes<html><body>
-<!--StartFragment-->
-Membro | Issue | Teste
--- | -- | --
-Kauã Machado | -- | --
-Gutemberg Portea | -- | --
-Marcos Victor| #58 | Teste de renderização do componente DeputadoCard com dados mockados usando React Testing Library
-Heverton Macedo| -- | --
-Matheus Kaiky| -- | --
-... | ... | ...
 
 ## Sprint Retrospective
 * ...
@@ -132,4 +197,5 @@ Matheus Kaiky| -- | --
 * ...
 ### Ações
 * ...
+
 
