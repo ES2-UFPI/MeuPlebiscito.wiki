@@ -115,9 +115,21 @@ Matheus Kaiky| -- | --
 * ...
 ### Implementado
 * ...
+## Testes<html><body>
+<!--StartFragment-->
+Membro | Issue | Teste
+-- | -- | --
+Kauã Machado | -- | --
+Gutemberg Portea | -- | --
+Marcos Victor| #58 | Teste de renderização do componente DeputadoCard com dados mockados usando React Testing Library
+Heverton Macedo| -- | --
+Matheus Kaiky| -- | --
+... | ... | ...
+
 ## Sprint Retrospective
 * ...
 ### Problemas
 * ...
 ### Ações
 * ...
+
